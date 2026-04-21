@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Cultivating Coders | Our Story & Team</title>
+  <meta name="description" content="Cultivating Coders — born as a coding camp in 2012, now an SBA 8(a) certified technology consulting firm serving federal agencies and higher education in Albuquerque, NM.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0f2b4c', dark: '#091d33', light: '#1a3d6b' },
+            brand: { green: '#48be52', light: '#a4de68', dark: '#3fb557' }
+          },
+          fontFamily: { museo: ['"Museo Slab"', 'Georgia', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @font-face { font-family: 'Museo Slab'; src: url('/assets/fonts/MuseoSlab-500.otf') format('opentype'); font-weight: 500; font-display: swap; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .badge-8a { background: linear-gradient(135deg, #a4de68, #3fb557); color: #0f2b4c; }
+    .stat-grad { background: linear-gradient(135deg, #3fb557, #48be52); }
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- NAV -->
+  <nav class="bg-navy sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-28">
+        <a href="/"><img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-28 w-auto"></a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Home</a>
+          <a href="/capabilities.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Capabilities</a>
+          <a href="/past-performance.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Past Performance</a>
+          <a href="/about.html" class="text-brand-light text-sm font-semibold border-b border-brand-green pb-0.5">About</a>
+          <a href="/contact.html" class="bg-brand-green hover:bg-brand-dark text-white px-4 py-2 rounded text-sm font-semibold transition-colors">Contact Us</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none" aria-label="Toggle menu">
+          <svg id="menu-icon" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="close-icon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10">
+      <div class="px-4 py-3 space-y-1">
+        <a href="/" class="block text-white/75 hover:text-white py-2 text-sm">Home</a>
+        <a href="/capabilities.html" class="block text-white/75 hover:text-white py-2 text-sm">Capabilities</a>
+        <a href="/past-performance.html" class="block text-white/75 hover:text-white py-2 text-sm">Past Performance</a>
+        <a href="/about.html" class="block text-brand-light py-2 text-sm font-semibold">About</a>
+        <a href="/contact.html" class="block bg-brand-green text-white px-4 py-2 rounded text-sm font-semibold text-center mt-2">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="bg-navy py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h1 class="font-museo text-4xl sm:text-5xl text-white mb-4">About Cultivating Coders</h1>
+        <p class="text-white/65 text-lg leading-relaxed">We started by teaching people to code. Now we build and secure the systems that matter most. Here's how we got here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Our Story</span>
+          <h2 class="font-museo text-3xl sm:text-4xl text-navy mt-2 mb-6">From Coding Camp to Federal Contractor</h2>
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <p>Cultivating Coders was founded in Albuquerque, New Mexico with a simple conviction: that access to technology education changes lives. For over a decade, we ran one of the region's most respected coding camps — training hundreds of students and placing them into meaningful technology careers.</p>
+            <p>That work gave us something most consulting firms don't have: a deep, ground-up understanding of how technology is learned, built, and broken. We didn't just write software — we taught others how to think about it.</p>
+            <p>Over time, the organizations we served started asking for more. More architecture. More security. More systems expertise. We answered. Today, Cultivating Coders is an SBA 8(a) certified technology consulting firm — and those coding camp roots aren't just history. They're the reason our team thinks differently than most.</p>
+          </div>
+        </div>
+        <div class="stat-grad rounded-2xl p-10">
+          <div class="grid grid-cols-2 gap-8">
+            <div class="text-center"><div class="font-museo text-5xl text-white mb-2">10+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Years in Operation</div></div>
+            <div class="text-center"><div class="font-museo text-5xl text-white mb-2">500+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Students Trained</div></div>
+            <div class="text-center"><div class="font-museo text-5xl text-white mb-2">25+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Contracts Delivered</div></div>
+            <div class="text-center"><div class="font-museo text-5xl text-white mb-2">14+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Client Organizations</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VALUES -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Mission & Values</h2>
+        <p class="text-gray-500 text-lg leading-relaxed">"We cultivate the conditions for technology to serve people — whether that's training a first-generation coder or securing a federal agency's most critical systems."</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h4 class="font-museo text-navy text-lg mb-2">Accountability</h4>
+          <p class="text-gray-500 text-sm leading-relaxed">We deliver what we commit to. Federal clients don't have room for missed deadlines or half-measures, and neither do we.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h4 class="font-museo text-navy text-lg mb-2">Impact Over Volume</h4>
+          <p class="text-gray-500 text-sm leading-relaxed">We take on work where we can make a genuine difference — not every contract, but the right ones.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-museo text-navy text-lg mb-2">Community Roots</h4>
+          <p class="text-gray-500 text-sm leading-relaxed">We grew up in Albuquerque's tech community and we invest in it. Our education background shapes how we build and who we hire.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Leadership Team</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm leading-relaxed">The people behind the work. Reach out — we'd love to tell you more about what we do.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">CA</span></div>
+          <h4 class="font-museo text-navy text-xl mb-1">Charles Ashley III</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mb-3">Chief Executive Officer</p>
+          <p class="text-gray-500 text-sm leading-relaxed">Founder and CEO with over a decade of experience leading technology education and consulting initiatives across federal and commercial sectors.</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">BT</span></div>
+          <h4 class="font-museo text-navy text-xl mb-1">Brandon Trebitowski</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mb-3">Chief Technology Officer</p>
+          <p class="text-gray-500 text-sm leading-relaxed">Seasoned technologist and engineering leader driving architecture, platform strategy, and technical delivery across all client engagements.</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">VR</span></div>
+          <h4 class="font-museo text-navy text-xl mb-1">Vanessa Roanhorse</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mb-3">Client Relations</p>
+          <p class="text-gray-500 text-sm leading-relaxed">Relationship-focused leader building and sustaining the partnerships that drive Cultivating Coders' mission across sectors.</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 text-center border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">AK</span></div>
+          <h4 class="font-museo text-navy text-xl mb-1">Adrienne Koplik</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mb-3">Operations</p>
+          <p class="text-gray-500 text-sm leading-relaxed">Operations leader ensuring every engagement runs on time, on scope, and to the standards our clients depend on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIXEGON PARTNERSHIP -->
+  <section class="py-16 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-start gap-8">
+        <div class="flex-shrink-0 w-16 h-16 bg-navy/5 rounded-xl flex items-center justify-center">
+          <svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        </div>
+        <div>
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Teaming Partner</span>
+          <h3 class="font-museo text-2xl text-navy mt-1 mb-3">A Pixegon Partner</h3>
+          <p class="text-gray-500 leading-relaxed text-sm">Cultivating Coders works in partnership with <a href="https://pixegon.com" target="_blank" rel="noopener noreferrer" class="text-brand-dark hover:text-brand-green font-medium transition-colors">Pixegon</a>, an established technology consultancy with additional delivery capacity and past performance. This partnership allows Cultivating Coders to bring expanded bench strength to larger or more complex engagements without sacrificing the responsiveness and accountability of a small, focused team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-navy py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-museo text-3xl sm:text-4xl text-white mb-4">Let's Work Together</h2>
+      <p class="text-white/60 text-lg mb-10">We'd love to learn more about your requirement and tell you how we can help.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/contact.html" class="bg-brand-green hover:bg-brand-dark text-white px-8 py-4 rounded font-semibold transition-colors">Request a Capabilities Briefing</a>
+        <a href="/assets/docs/CC_Capability_Statement.pdf" download class="border-2 border-white/40 hover:border-white text-white hover:bg-white/10 px-8 py-4 rounded font-semibold transition-colors inline-flex items-center justify-center gap-2">
+          <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          Download Cap Statement
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 mb-10">
+        <div class="md:col-span-2">
+          <img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-24 mb-4">
+          <p class="text-white/40 text-sm leading-relaxed max-w-xs">SBA 8(a) certified technology consulting firm. Serving federal agencies and higher education since 2012.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="badge-8a px-3 py-1 rounded text-xs font-bold font-museo">SBA 8(a)</span>
+            <span class="bg-white/10 text-white/50 px-3 py-1 rounded text-xs">SAM.gov Registered</span>
+          </div>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Company</h5>
+          <ul class="space-y-2.5">
+            <li><a href="/capabilities.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Capabilities</a></li>
+            <li><a href="/past-performance.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Past Performance</a></li>
+            <li><a href="/about.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">About</a></li>
+            <li><a href="/contact.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Contact</h5>
+          <ul class="space-y-2.5">
+            <li><a href="mailto:info@cultivatecoders.com" class="text-white/40 hover:text-white/80 text-sm transition-colors">info@cultivatecoders.com</a></li>
+            <li><span class="text-white/40 text-sm">Albuquerque, New Mexico</span></li>
+            <li class="pt-3"><div class="text-white/25 text-xs uppercase tracking-widest mb-1">NAICS</div><div class="text-white/40 text-xs">541511 · 541512 · 511210</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-white/25 text-xs">&copy; 2025 Cultivating Coders LLC. All rights reserved.</p>
+        <p class="text-white/20 text-xs">A <a href="https://pixegon.com" target="_blank" rel="noopener noreferrer" class="hover:text-white/40 transition-colors">Pixegon</a> Partner</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

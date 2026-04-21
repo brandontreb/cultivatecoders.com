@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Past Performance | Cultivating Coders | Federal & Commercial Clients</title>
+  <meta name="description" content="Cultivating Coders past performance — federal defense, healthcare, nonprofits, higher education, and Fortune 500 clients including AFRL, MassMutual, Microsoft, and Teach For America.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0f2b4c', dark: '#091d33', light: '#1a3d6b' },
+            brand: { green: '#48be52', light: '#a4de68', dark: '#3fb557' }
+          },
+          fontFamily: { museo: ['"Museo Slab"', 'Georgia', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @font-face { font-family: 'Museo Slab'; src: url('/assets/fonts/MuseoSlab-500.otf') format('opentype'); font-weight: 500; font-display: swap; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .badge-8a { background: linear-gradient(135deg, #a4de68, #3fb557); color: #0f2b4c; }
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- NAV -->
+  <nav class="bg-navy sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-28">
+        <a href="/"><img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-28 w-auto"></a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Home</a>
+          <a href="/capabilities.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Capabilities</a>
+          <a href="/past-performance.html" class="text-brand-light text-sm font-semibold border-b border-brand-green pb-0.5">Past Performance</a>
+          <a href="/about.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">About</a>
+          <a href="/contact.html" class="bg-brand-green hover:bg-brand-dark text-white px-4 py-2 rounded text-sm font-semibold transition-colors">Contact Us</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none" aria-label="Toggle menu">
+          <svg id="menu-icon" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="close-icon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10">
+      <div class="px-4 py-3 space-y-1">
+        <a href="/" class="block text-white/75 hover:text-white py-2 text-sm">Home</a>
+        <a href="/capabilities.html" class="block text-white/75 hover:text-white py-2 text-sm">Capabilities</a>
+        <a href="/past-performance.html" class="block text-brand-light py-2 text-sm font-semibold">Past Performance</a>
+        <a href="/about.html" class="block text-white/75 hover:text-white py-2 text-sm">About</a>
+        <a href="/contact.html" class="block bg-brand-green text-white px-4 py-2 rounded text-sm font-semibold text-center mt-2">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="bg-navy py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h1 class="font-museo text-4xl sm:text-5xl text-white mb-4">Past Performance</h1>
+        <p class="text-white/65 text-lg leading-relaxed">We've delivered for federal defense, healthcare, higher education, nonprofits, and Fortune 500 organizations. Here's the record.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT GRID -->
+  <section class="py-16 bg-gray-50 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-museo text-2xl text-navy mb-8">Client Organizations</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Federal · Defense</span>
+          <span class="font-museo text-navy font-medium">U.S. Air Force / AFRL</span>
+          <span class="text-gray-400 text-xs">Air Force Research Laboratory</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Federal · Defense</span>
+          <span class="font-museo text-navy font-medium">AFOTEC — Kirtland AFB</span>
+          <span class="text-gray-400 text-xs">AF Operational Test &amp; Evaluation</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Financial Services</span>
+          <span class="font-museo text-navy font-medium">MassMutual</span>
+          <span class="text-gray-400 text-xs">Insurance &amp; Financial Services</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Technology</span>
+          <span class="font-museo text-navy font-medium">Microsoft</span>
+          <span class="text-gray-400 text-xs">Enterprise Technology</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Healthcare</span>
+          <span class="font-museo text-navy font-medium">Delta Dental</span>
+          <span class="text-gray-400 text-xs">Dental Insurance</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Healthcare</span>
+          <span class="font-museo text-navy font-medium">Hawaii Dental Services</span>
+          <span class="text-gray-400 text-xs">Health Insurance</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Nonprofit · Education</span>
+          <span class="font-museo text-navy font-medium">Teach For America</span>
+          <span class="text-gray-400 text-xs">National Education Nonprofit</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Higher Education</span>
+          <span class="font-museo text-navy font-medium">CNM / TechHire NM</span>
+          <span class="text-gray-400 text-xs">Workforce Development</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Financial / Nonprofit</span>
+          <span class="font-museo text-navy font-medium">Nusenda Foundation</span>
+          <span class="text-gray-400 text-xs">Community Foundation</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Technology / Data</span>
+          <span class="font-museo text-navy font-medium">RS21</span>
+          <span class="text-gray-400 text-xs">Data Science &amp; Analytics</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Municipal Government</span>
+          <span class="font-museo text-navy font-medium">City of Oklahoma City</span>
+          <span class="text-gray-400 text-xs">Local Government</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Municipal Government</span>
+          <span class="font-museo text-navy font-medium">City of Albuquerque</span>
+          <span class="text-gray-400 text-xs">Local Government</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED CASE STUDIES -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-museo text-2xl sm:text-3xl text-navy mb-10">Featured Engagements</h2>
+      <div class="space-y-8">
+
+        <div class="border border-gray-200 rounded-2xl p-8 sm:p-10">
+          <div class="flex flex-wrap items-start gap-4 mb-6">
+            <div class="w-14 h-14 bg-navy/5 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4z"/></svg></div>
+            <div>
+              <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Federal · Defense · Non-Personal Services</div>
+              <h3 class="font-museo text-2xl text-navy">AFOTEC — Kirtland Air Force Base</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">Non-personal services providing on-site expertise and intellectual resources in the continued development of the Air Force Test Ops Planning System (AFTOPS) and alignment with AF Digital Engineering Initiatives. Also included complete custom development of an internal ticketing system deployed across the entire organization.</p>
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Sector</div><div class="font-medium text-navy text-sm">Federal Defense</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Services</div><div class="font-medium text-navy text-sm">Dev, Systems, Architecture</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Tech</div><div class="font-medium text-navy text-sm">Microsoft Suite, .NET</div></div>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-2xl p-8 sm:p-10">
+          <div class="flex flex-wrap items-start gap-4 mb-6">
+            <div class="w-14 h-14 bg-navy/5 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></div>
+            <div>
+              <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Healthcare · Insurance · Architecture</div>
+              <h3 class="font-museo text-2xl text-navy">Hawaii Dental Services</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">Solution design and architecture engagement with a Hawaii-based health insurance provider to establish a technical strategy and framework implementation for their public and internal portals. Development activities included infrastructure setup and configuration, .NET core service prototypes, an AngularJS SPA prototype, and a Material + Bootstrap design system.</p>
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Sector</div><div class="font-medium text-navy text-sm">Healthcare / Insurance</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Services</div><div class="font-medium text-navy text-sm">Architecture, Dev, UI/UX</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Tech</div><div class="font-medium text-navy text-sm">.NET, AngularJS, Material</div></div>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-2xl p-8 sm:p-10">
+          <div class="flex flex-wrap items-start gap-4 mb-6">
+            <div class="w-14 h-14 bg-navy/5 rounded-xl flex items-center justify-center flex-shrink-0"><svg class="w-7 h-7 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"/></svg></div>
+            <div>
+              <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Higher Education · Workforce Development</div>
+              <h3 class="font-museo text-2xl text-navy">CNM Ingenuity / TechHire New Mexico</h3>
+            </div>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">Partnership with CNM Ingenuity's TechHire New Mexico initiative to develop and deliver coding education programs, expanding access to technical careers for underrepresented communities in New Mexico. This engagement builds directly on Cultivating Coders' decade-long history as a coding education provider.</p>
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Sector</div><div class="font-medium text-navy text-sm">Higher Education</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Services</div><div class="font-medium text-navy text-sm">Curriculum, Instruction, Dev</div></div>
+            <div class="bg-gray-50 rounded-lg p-4"><div class="text-xs text-gray-400 uppercase tracking-wide mb-1">Focus</div><div class="font-medium text-navy text-sm">Workforce Development</div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-navy py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-museo text-3xl sm:text-4xl text-white mb-4">Let's Add Your Organization to the List</h2>
+      <p class="text-white/60 text-lg mb-10">Download our capabilities statement or reach out directly to discuss how we can support your mission.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/assets/docs/CC_Capability_Statement.pdf" download class="bg-brand-green hover:bg-brand-dark text-white px-8 py-4 rounded font-semibold transition-colors inline-flex items-center justify-center gap-2">
+          <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          Download Capabilities Statement
+        </a>
+        <a href="/contact.html" class="border-2 border-white/40 hover:border-white text-white hover:bg-white/10 px-8 py-4 rounded font-semibold transition-colors">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 mb-10">
+        <div class="md:col-span-2">
+          <img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-24 mb-4">
+          <p class="text-white/40 text-sm leading-relaxed max-w-xs">SBA 8(a) certified technology consulting firm. Serving federal agencies and higher education since 2012.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="badge-8a px-3 py-1 rounded text-xs font-bold font-museo">SBA 8(a)</span>
+            <span class="bg-white/10 text-white/50 px-3 py-1 rounded text-xs">SAM.gov Registered</span>
+          </div>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Company</h5>
+          <ul class="space-y-2.5">
+            <li><a href="/capabilities.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Capabilities</a></li>
+            <li><a href="/past-performance.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Past Performance</a></li>
+            <li><a href="/about.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">About</a></li>
+            <li><a href="/contact.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Contact</h5>
+          <ul class="space-y-2.5">
+            <li><a href="mailto:info@cultivatecoders.com" class="text-white/40 hover:text-white/80 text-sm transition-colors">info@cultivatecoders.com</a></li>
+            <li><span class="text-white/40 text-sm">Albuquerque, New Mexico</span></li>
+            <li class="pt-3"><div class="text-white/25 text-xs uppercase tracking-widest mb-1">NAICS</div><div class="text-white/40 text-xs">541511 · 541512 · 511210</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-white/25 text-xs">&copy; 2025 Cultivating Coders LLC. All rights reserved.</p>
+        <p class="text-white/20 text-xs">A <a href="https://pixegon.com" target="_blank" rel="noopener noreferrer" class="hover:text-white/40 transition-colors">Pixegon</a> Partner</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

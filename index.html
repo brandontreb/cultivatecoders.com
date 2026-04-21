@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cultivating Coders | Federal IT Consulting | SBA 8(a) Certified</title>
+  <meta name="description" content="Cultivating Coders is an SBA 8(a) certified IT consulting firm serving federal agencies and higher education. NAICS 541511, 541512, 511210. Based in Albuquerque, NM.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0f2b4c', dark: '#091d33', light: '#1a3d6b' },
+            brand: { green: '#48be52', light: '#a4de68', dark: '#3fb557' }
+          },
+          fontFamily: { museo: ['"Museo Slab"', 'Georgia', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @font-face { font-family: 'Museo Slab'; src: url('/assets/fonts/MuseoSlab-500.otf') format('opentype'); font-weight: 500; font-display: swap; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, #a4de68, #3fb557); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-glow { background-image: radial-gradient(ellipse at 15% 85%, rgba(72,190,82,0.10) 0%, transparent 55%), radial-gradient(ellipse at 85% 15%, rgba(72,190,82,0.06) 0%, transparent 55%); }
+    .badge-8a { background: linear-gradient(135deg, #a4de68, #3fb557); color: #0f2b4c; }
+    .stat-grad { background: linear-gradient(135deg, #3fb557, #48be52); }
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- NAV -->
+  <nav class="bg-navy sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-28">
+        <a href="/"><img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-28 w-auto"></a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/" class="text-brand-light text-sm font-semibold border-b border-brand-green pb-0.5">Home</a>
+          <a href="/capabilities.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Capabilities</a>
+          <a href="/past-performance.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">Past Performance</a>
+          <a href="/about.html" class="text-white/75 hover:text-white text-sm font-medium transition-colors">About</a>
+          <a href="/contact.html" class="bg-brand-green hover:bg-brand-dark text-white px-4 py-2 rounded text-sm font-semibold transition-colors">Contact Us</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none" aria-label="Toggle menu">
+          <svg id="menu-icon" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="close-icon" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10">
+      <div class="px-4 py-3 space-y-1">
+        <a href="/" class="block text-brand-light py-2 text-sm font-semibold">Home</a>
+        <a href="/capabilities.html" class="block text-white/75 hover:text-white py-2 text-sm">Capabilities</a>
+        <a href="/past-performance.html" class="block text-white/75 hover:text-white py-2 text-sm">Past Performance</a>
+        <a href="/about.html" class="block text-white/75 hover:text-white py-2 text-sm">About</a>
+        <a href="/contact.html" class="block bg-brand-green text-white px-4 py-2 rounded text-sm font-semibold text-center mt-2">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="bg-navy hero-glow min-h-screen flex items-center">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="max-w-4xl">
+        <div class="flex flex-wrap gap-3 mb-8">
+          <span class="badge-8a inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-bold tracking-wide uppercase font-museo">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            SBA 8(a) Certified
+          </span>
+          <span class="bg-white/10 border border-white/20 text-white/80 px-4 py-1.5 rounded-full text-sm">NAICS 541511 · 541512 · 511210</span>
+          <span class="bg-white/10 border border-white/20 text-white/80 px-4 py-1.5 rounded-full text-sm">SAM.gov Registered</span>
+        </div>
+        <h1 class="font-museo text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-6">
+          Technology That Serves<br><span class="gradient-text">the Mission.</span>
+        </h1>
+        <p class="text-white/75 text-lg sm:text-xl max-w-2xl mb-10 leading-relaxed">
+          Cultivating Coders is an SBA 8(a) certified technology consulting firm. We build, secure, and scale the systems federal agencies and higher education institutions depend on.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="/assets/docs/CC_Capability_Statement.pdf" download class="bg-brand-green hover:bg-brand-dark text-white px-8 py-4 rounded font-semibold text-center transition-colors inline-flex items-center justify-center gap-2">
+            <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download Capabilities Statement
+          </a>
+          <a href="/contact.html" class="border-2 border-white/50 hover:border-white text-white hover:bg-white/10 px-8 py-4 rounded font-semibold text-center transition-colors">Request a Capabilities Briefing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="bg-gray-50 py-14 border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest mb-8">Trusted By</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">U.S. Air Force / AFRL</span></div>
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Microsoft</span></div>
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">MassMutual</span></div>
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Teach For America</span></div>
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Delta Dental</span></div>
+        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Hawaii Dental Services</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Who We Serve</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm leading-relaxed">From defense acquisition offices to university technology departments — we bring enterprise-grade expertise to organizations with a mission.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-navy rounded-2xl p-10 text-white relative overflow-hidden">
+          <div class="absolute -bottom-8 -right-8 w-48 h-48 rounded-full border border-white/5 pointer-events-none"></div>
+          <div class="absolute -bottom-16 -right-16 w-64 h-64 rounded-full border border-white/5 pointer-events-none"></div>
+          <div class="w-12 h-12 bg-brand-green/15 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4z"/></svg>
+          </div>
+          <h3 class="font-museo text-2xl mb-3">Federal Government</h3>
+          <p class="text-white/70 leading-relaxed mb-6 text-sm">As an SBA 8(a) certified contractor, we're positioned for direct awards, set-aside contracts, and teaming arrangements. Our past performance spans Air Force research labs, operational test centers, and municipal governments.</p>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex items-center gap-2 text-white/65"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>8(a) Direct Award Eligible</li>
+            <li class="flex items-center gap-2 text-white/65"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>SAM.gov Registered</li>
+            <li class="flex items-center gap-2 text-white/65"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>NAICS 541511 · 541512 · 511210</li>
+          </ul>
+        </div>
+        <div class="bg-gray-50 rounded-2xl p-10 border border-gray-200 relative overflow-hidden">
+          <div class="absolute -bottom-8 -right-8 w-48 h-48 rounded-full border border-brand-green/10 pointer-events-none"></div>
+          <div class="absolute -bottom-16 -right-16 w-64 h-64 rounded-full border border-brand-green/5 pointer-events-none"></div>
+          <div class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m0-6l6.16-3.422"/></svg>
+          </div>
+          <h3 class="font-museo text-2xl text-navy mb-3">Higher Education</h3>
+          <p class="text-gray-500 leading-relaxed mb-6 text-sm">From workforce development platforms to campus IT modernization, we help higher education institutions better serve students and faculty. Our roots in coding education run deep — over a decade of it.</p>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex items-center gap-2 text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>Workforce Development Programs</li>
+            <li class="flex items-center gap-2 text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>Platform Modernization & Integration</li>
+            <li class="flex items-center gap-2 text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>Custom Application Development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="py-20 bg-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-white mb-4">Core Capabilities</h2>
+        <p class="text-white/50 max-w-xl mx-auto text-sm">End-to-end technology services from architecture through delivery.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white/5 border border-white/10 hover:border-brand-green/40 rounded-xl p-6 transition-colors group">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-brand-green/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h4 class="font-museo text-white text-lg mb-2">Security & Assessments</h4>
+          <p class="text-white/50 text-sm leading-relaxed">Vulnerability analysis, application security reviews, and compliance assessments across PHP and .NET stacks.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 hover:border-brand-green/40 rounded-xl p-6 transition-colors group">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-brand-green/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h4 class="font-museo text-white text-lg mb-2">Platform Management</h4>
+          <p class="text-white/50 text-sm leading-relaxed">24/7 infrastructure monitoring, patching, incident response, and cloud strategy for Azure, AWS, and GCP.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 hover:border-brand-green/40 rounded-xl p-6 transition-colors group">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-brand-green/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+          </div>
+          <h4 class="font-museo text-white text-lg mb-2">Software Architecture & Dev</h4>
+          <p class="text-white/50 text-sm leading-relaxed">Full-cycle custom development in .NET, PHP, and iOS. Greenfield architecture or partnered delivery.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 hover:border-brand-green/40 rounded-xl p-6 transition-colors group">
+          <div class="w-10 h-10 bg-brand-green/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-brand-green/20 transition-colors">
+            <svg class="w-5 h-5 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg>
+          </div>
+          <h4 class="font-museo text-white text-lg mb-2">Systems & Infrastructure</h4>
+          <p class="text-white/50 text-sm leading-relaxed">Datacenter topology, cloud-native design, and hybrid infrastructure for public and private sector organizations.</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="/capabilities.html" class="border border-brand-green/50 hover:border-brand-green text-brand-green hover:bg-brand-green/10 px-8 py-3 rounded font-semibold transition-colors inline-block text-sm">View Full Capabilities →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stat-grad py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="font-museo text-3xl sm:text-4xl text-white mb-3">Built From the Ground Up</h2>
+        <p class="text-white/80 max-w-xl mx-auto text-sm leading-relaxed">What started as a coding camp in Albuquerque has grown into a trusted technology partner for federal agencies, national nonprofits, and Fortune 500 companies.</p>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-3xl mx-auto">
+        <div class="text-center"><div class="font-museo text-5xl sm:text-6xl text-white mb-2">10+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Years in Operation</div></div>
+        <div class="text-center"><div class="font-museo text-5xl sm:text-6xl text-white mb-2">500+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Students Trained</div></div>
+        <div class="text-center"><div class="font-museo text-5xl sm:text-6xl text-white mb-2">25+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Contracts Delivered</div></div>
+        <div class="text-center"><div class="font-museo text-5xl sm:text-6xl text-white mb-2">14+</div><div class="text-white/75 text-xs uppercase tracking-widest font-semibold">Client Organizations</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAST PERFORMANCE PREVIEW -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Past Performance</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm">Proven delivery across federal defense, healthcare, and workforce development sectors.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="border border-gray-200 rounded-xl p-8 hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-12 h-12 bg-navy/5 rounded-lg flex items-center justify-center flex-shrink-0"><svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4z"/></svg></div>
+            <div>
+              <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Federal · Defense</div>
+              <h4 class="font-museo text-navy text-xl">AFOTEC — Kirtland Air Force Base</h4>
+            </div>
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed">On-site expertise for the AF Test Ops Planning System (AFTOPS) and alignment with AF Digital Engineering Initiatives. Complete custom development of an internal ticketing system deployed organization-wide.</p>
+        </div>
+        <div class="border border-gray-200 rounded-xl p-8 hover:shadow-md transition-shadow">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-12 h-12 bg-navy/5 rounded-lg flex items-center justify-center flex-shrink-0"><svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></div>
+            <div>
+              <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Healthcare · Insurance</div>
+              <h4 class="font-museo text-navy text-xl">Hawaii Dental Services</h4>
+            </div>
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed">Solution design and architecture for a Hawaii-based health insurer — technical strategy for public and internal portals. Delivered infrastructure setup, .NET core service prototypes, and a Material + Bootstrap design system.</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="/past-performance.html" class="text-brand-green hover:text-brand-dark font-semibold text-sm inline-flex items-center gap-1.5 transition-colors">View All Past Performance <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Leadership</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm">Experienced technologists and relationship builders committed to mission-driven work.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">CA</span></div>
+          <h4 class="font-museo text-navy text-lg">Charles Ashley III</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mt-1">Chief Executive Officer</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">BT</span></div>
+          <h4 class="font-museo text-navy text-lg">Brandon Trebitowski</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mt-1">Chief Technology Officer</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">VR</span></div>
+          <h4 class="font-museo text-navy text-lg">Vanessa Roanhorse</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mt-1">Client Relations</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <div class="w-20 h-20 bg-navy rounded-full mx-auto mb-4 flex items-center justify-center"><span class="font-museo text-white text-xl">AK</span></div>
+          <h4 class="font-museo text-navy text-lg">Adrienne Koplik</h4>
+          <p class="text-brand-green text-xs font-bold uppercase tracking-wide mt-1">Operations</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="/about.html" class="text-brand-green hover:text-brand-dark font-semibold text-sm inline-flex items-center gap-1.5 transition-colors">Meet the Team <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="bg-navy py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-museo text-3xl sm:text-4xl text-white mb-4">Ready to Work Together?</h2>
+      <p class="text-white/60 text-lg mb-10 max-w-2xl mx-auto">We're actively accepting new federal and higher education contracts. Download our capabilities statement or schedule a briefing to get started.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/assets/docs/CC_Capability_Statement.pdf" download class="bg-brand-green hover:bg-brand-dark text-white px-8 py-4 rounded font-semibold transition-colors inline-flex items-center justify-center gap-2">
+          <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          Download Capabilities Statement
+        </a>
+        <a href="/contact.html" class="border-2 border-white/40 hover:border-white text-white hover:bg-white/10 px-8 py-4 rounded font-semibold transition-colors">Request a Briefing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 mb-10">
+        <div class="md:col-span-2">
+          <img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders" class="h-24 mb-4">
+          <p class="text-white/40 text-sm leading-relaxed max-w-xs">SBA 8(a) certified technology consulting firm. Serving federal agencies and higher education since 2012.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="badge-8a px-3 py-1 rounded text-xs font-bold font-museo">SBA 8(a)</span>
+            <span class="bg-white/10 text-white/50 px-3 py-1 rounded text-xs">SAM.gov Registered</span>
+          </div>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Company</h5>
+          <ul class="space-y-2.5">
+            <li><a href="/capabilities.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Capabilities</a></li>
+            <li><a href="/past-performance.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Past Performance</a></li>
+            <li><a href="/about.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">About</a></li>
+            <li><a href="/contact.html" class="text-white/40 hover:text-white/80 text-sm transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white/70 font-bold text-xs uppercase tracking-widest mb-4">Contact</h5>
+          <ul class="space-y-2.5">
+            <li><a href="mailto:info@cultivatecoders.com" class="text-white/40 hover:text-white/80 text-sm transition-colors">info@cultivatecoders.com</a></li>
+            <li><span class="text-white/40 text-sm">Albuquerque, New Mexico</span></li>
+            <li class="pt-3"><div class="text-white/25 text-xs uppercase tracking-widest mb-1">NAICS</div><div class="text-white/40 text-xs">541511 · 541512 · 511210</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-white/25 text-xs">&copy; 2025 Cultivating Coders LLC. All rights reserved.</p>
+        <p class="text-white/20 text-xs">A <a href="https://pixegon.com" target="_blank" rel="noopener noreferrer" class="hover:text-white/40 transition-colors">Pixegon</a> Partner</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
