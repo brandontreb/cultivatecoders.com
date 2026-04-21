@@ -61,9 +61,9 @@
   </nav>
 
   <!-- HERO -->
-  <section class="bg-navy hero-glow min-h-screen flex items-center">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-      <div class="max-w-4xl">
+  <section class="bg-navy hero-glow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div class="max-w-full">
         <div class="flex flex-wrap gap-3 mb-8">
           <span class="badge-8a inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-bold tracking-wide uppercase font-museo">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
@@ -72,10 +72,10 @@
           <span class="bg-white/10 border border-white/20 text-white/80 px-4 py-1.5 rounded-full text-sm">NAICS 541511 · 541512 · 511210</span>
           <span class="bg-white/10 border border-white/20 text-white/80 px-4 py-1.5 rounded-full text-sm">SAM.gov Registered</span>
         </div>
-        <h1 class="font-museo text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-6">
+        <h1 class="font-museo text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-tight mb-6">
           Technology That Serves<br><span class="gradient-text">the Mission.</span>
         </h1>
-        <p class="text-white/75 text-lg sm:text-xl max-w-2xl mb-10 leading-relaxed">
+        <p class="text-white/75 text-lg sm:text-xl max-w-3xl mb-10 leading-relaxed">
           Cultivating Coders is an SBA 8(a) certified technology consulting firm. We build, secure, and scale the systems federal agencies and higher education institutions depend on.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
@@ -90,16 +90,40 @@
   </section>
 
   <!-- TRUSTED BY -->
-  <section class="bg-gray-50 py-14 border-y border-gray-200">
+  <section class="bg-white py-12 border-y border-gray-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <p class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest mb-8">Trusted By</p>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">U.S. Air Force / AFRL</span></div>
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Microsoft</span></div>
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">MassMutual</span></div>
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Teach For America</span></div>
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Delta Dental</span></div>
-        <div class="bg-white rounded-lg p-4 flex items-center justify-center shadow-sm border border-gray-100 min-h-[64px]"><span class="font-museo text-navy text-sm font-medium text-center leading-tight">Hawaii Dental Services</span></div>
+      <p class="text-center text-xs font-bold text-gray-300 uppercase tracking-widest mb-8">Trusted By</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/airforce.svg" alt="U.S. Air Force" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Federal · Defense</span>
+          <span class="font-museo text-navy font-medium">U.S. Air Force / AFRL</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/microsoft.svg" alt="Microsoft" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Technology</span>
+          <span class="font-museo text-navy font-medium">Microsoft</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/massmutual.svg" alt="MassMutual" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Financial Services</span>
+          <span class="font-museo text-navy font-medium">MassMutual</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/teachforamerica.svg" alt="Teach For America" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Nonprofit · Education</span>
+          <span class="font-museo text-navy font-medium">Teach For America</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/deltadental.svg" alt="Delta Dental" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Healthcare</span>
+          <span class="font-museo text-navy font-medium">Delta Dental</span>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm flex flex-col gap-2">
+          <img src="/assets/img/partners/hawaiidental.svg" alt="Hawaii Dental Services" class="h-8 w-auto object-contain object-left mb-1">
+          <span class="text-xs text-brand-green font-bold uppercase tracking-wider">Healthcare</span>
+          <span class="font-museo text-navy font-medium">Hawaii Dental Services</span>
+        </div>
       </div>
     </div>
   </section>
@@ -109,7 +133,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
         <h2 class="font-museo text-3xl sm:text-4xl text-navy mb-4">Who We Serve</h2>
-        <p class="text-gray-500 max-w-xl mx-auto text-sm leading-relaxed">From defense acquisition offices to university technology departments — we bring enterprise-grade expertise to organizations with a mission.</p>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm leading-relaxed">From defense acquisition offices to university technology departments - we bring enterprise-grade expertise to organizations with a mission.</p>
       </div>
       <div class="grid md:grid-cols-2 gap-8">
         <div class="bg-navy rounded-2xl p-10 text-white relative overflow-hidden">
@@ -133,7 +157,7 @@
             <svg class="w-6 h-6 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m0-6l6.16-3.422"/></svg>
           </div>
           <h3 class="font-museo text-2xl text-navy mb-3">Higher Education</h3>
-          <p class="text-gray-500 leading-relaxed mb-6 text-sm">From workforce development platforms to campus IT modernization, we help higher education institutions better serve students and faculty. Our roots in coding education run deep — over a decade of it.</p>
+          <p class="text-gray-500 leading-relaxed mb-6 text-sm">From workforce development platforms to campus IT modernization, we help higher education institutions better serve students and faculty. Our roots in coding education run deep - over a decade of it.</p>
           <ul class="space-y-2.5 text-sm">
             <li class="flex items-center gap-2 text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>Workforce Development Programs</li>
             <li class="flex items-center gap-2 text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-brand-green flex-shrink-0"></span>Platform Modernization & Integration</li>
@@ -216,7 +240,7 @@
             <div class="w-12 h-12 bg-navy/5 rounded-lg flex items-center justify-center flex-shrink-0"><svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4z"/></svg></div>
             <div>
               <div class="text-xs text-brand-green font-bold uppercase tracking-wider mb-1">Federal · Defense</div>
-              <h4 class="font-museo text-navy text-xl">AFOTEC — Kirtland Air Force Base</h4>
+              <h4 class="font-museo text-navy text-xl">AFOTEC - Kirtland Air Force Base</h4>
             </div>
           </div>
           <p class="text-gray-500 text-sm leading-relaxed">On-site expertise for the AF Test Ops Planning System (AFTOPS) and alignment with AF Digital Engineering Initiatives. Complete custom development of an internal ticketing system deployed organization-wide.</p>
@@ -229,7 +253,7 @@
               <h4 class="font-museo text-navy text-xl">Hawaii Dental Services</h4>
             </div>
           </div>
-          <p class="text-gray-500 text-sm leading-relaxed">Solution design and architecture for a Hawaii-based health insurer — technical strategy for public and internal portals. Delivered infrastructure setup, .NET core service prototypes, and a Material + Bootstrap design system.</p>
+          <p class="text-gray-500 text-sm leading-relaxed">Solution design and architecture for a Hawaii-based health insurer - technical strategy for public and internal portals. Delivered infrastructure setup, .NET core service prototypes, and a Material + Bootstrap design system.</p>
         </div>
       </div>
       <div class="text-center mt-10">
