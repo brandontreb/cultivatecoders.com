@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cultivating Coders - Capability Statement</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @font-face { font-family: 'Museo Slab'; src: url('/assets/fonts/MuseoSlab-500.otf') format('opentype'); font-weight: 500; font-display: swap; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #fff;
+      color: #1a2a3a;
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+    }
+
+    @page { size: letter; margin: 0; }
+    @media print {
+      body { width: 8.5in; height: 11in; }
+      .page { page-break-after: avoid; }
+    }
+
+    .page {
+      width: 8.5in;
+      min-height: 11in;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    .header {
+      background: #0f2b4c;
+      padding: 28px 40px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .header img { height: 44px; }
+    .header-right { text-align: right; }
+    .header-right .cap-label {
+      font-family: 'Museo Slab', Georgia, serif;
+      color: #a4de68;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .header-right .cap-title {
+      font-family: 'Museo Slab', Georgia, serif;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    /* GREEN STRIPE */
+    .stripe {
+      background: linear-gradient(135deg, #48be52, #3fb557);
+      height: 5px;
+    }
+
+    /* BODY */
+    .body {
+      display: flex;
+      flex: 1;
+    }
+
+    /* LEFT COLUMN */
+    .left {
+      flex: 1;
+      padding: 28px 32px 28px 40px;
+      border-right: 1px solid #e8eef4;
+    }
+
+    /* RIGHT COLUMN */
+    .right {
+      width: 2.45in;
+      padding: 28px 28px 28px 24px;
+      background: #f4f7fa;
+    }
+
+    .section-label {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #48be52;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 16px;
+      color: #0f2b4c;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #48be52;
+    }
+
+    /* ABOUT */
+    .about-text {
+      font-size: 9.5px;
+      line-height: 1.65;
+      color: #445566;
+      margin-bottom: 20px;
+    }
+
+    /* CORE CAPABILITIES */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .cap-item {
+      background: #f4f7fa;
+      border-left: 3px solid #48be52;
+      padding: 9px 11px;
+    }
+    .cap-item-title {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 10px;
+      color: #0f2b4c;
+      margin-bottom: 4px;
+    }
+    .cap-item-naics {
+      font-size: 8px;
+      color: #7a99b8;
+      letter-spacing: 0.05em;
+    }
+    .cap-item-bullets {
+      margin-top: 5px;
+      padding-left: 0;
+      list-style: none;
+    }
+    .cap-item-bullets li {
+      font-size: 8.5px;
+      color: #445566;
+      padding: 1.5px 0;
+      padding-left: 10px;
+      position: relative;
+    }
+    .cap-item-bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #48be52;
+    }
+
+    /* PAST PERFORMANCE */
+    .perf-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 7px;
+    }
+    .perf-item {
+      background: #fff;
+      border: 1px solid #e0e8f0;
+      border-radius: 4px;
+      padding: 7px 9px;
+    }
+    .perf-sector {
+      font-size: 7.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #48be52;
+      margin-bottom: 2px;
+    }
+    .perf-name {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 9px;
+      color: #0f2b4c;
+    }
+
+    /* RIGHT COLUMN STYLES */
+    .info-block {
+      margin-bottom: 18px;
+    }
+    .info-block-title {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 10px;
+      color: #0f2b4c;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #d0dce8;
+      margin-bottom: 8px;
+    }
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 6px;
+    }
+    .info-key {
+      font-size: 7.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #7a99b8;
+      margin-bottom: 1px;
+    }
+    .info-val {
+      font-size: 9px;
+      color: #1a2a3a;
+      font-weight: 600;
+    }
+    .info-val.green { color: #3fb557; }
+
+    .badge-8a {
+      display: inline-block;
+      background: linear-gradient(135deg, #a4de68, #3fb557);
+      color: #0f2b4c;
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .naics-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .naics-code {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 13px;
+      color: #0f2b4c;
+      min-width: 52px;
+    }
+    .naics-desc {
+      font-size: 8px;
+      color: #7a99b8;
+      line-height: 1.3;
+    }
+
+    .differentiator {
+      background: #0f2b4c;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+    .differentiator p {
+      font-size: 8.5px;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.55;
+      font-style: italic;
+    }
+    .differentiator .diff-name {
+      font-family: 'Museo Slab', Georgia, serif;
+      font-size: 10px;
+      color: #a4de68;
+      margin-bottom: 5px;
+    }
+
+    /* FOOTER */
+    .footer {
+      background: #0f2b4c;
+      padding: 12px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-left {
+      font-size: 8px;
+      color: rgba(255,255,255,0.4);
+    }
+    .footer-right {
+      font-size: 8px;
+      color: rgba(255,255,255,0.4);
+      text-align: right;
+    }
+    .footer-right a { color: rgba(164,222,104,0.7); text-decoration: none; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <img src="/assets/logos/Logo_White_with_Type_Horizontal.svg" alt="Cultivating Coders">
+    <div class="header-right">
+      <span class="cap-label">SBA 8(a) Certified Small Business</span>
+      <div class="cap-title">Capability Statement</div>
+    </div>
+  </div>
+  <div class="stripe"></div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- LEFT -->
+    <div class="left">
+
+      <!-- ABOUT -->
+      <div class="section-label">Company Overview</div>
+      <div class="about-text">
+        Cultivating Coders is an SBA 8(a) certified technology consulting firm based in Albuquerque, New Mexico. Founded over a decade ago as one of the region's most respected coding education programs, we have evolved into a full-service IT consulting firm delivering security assessments, software development, platform management, and systems engineering to federal agencies and higher education institutions nationwide.
+        <br><br>
+        Our roots in technology education give us a rare perspective: we understand how systems are built, how they break, and how people learn to use them. That foundation shapes the way we approach every engagement - with clarity, accountability, and a commitment to outcomes over activity.
+      </div>
+
+      <!-- CORE CAPABILITIES -->
+      <div class="section-label">Core Capabilities</div>
+      <div class="cap-grid">
+        <div class="cap-item">
+          <div class="cap-item-title">Security &amp; Application Assessments</div>
+          <div class="cap-item-naics">NAICS 541511 · 541512</div>
+          <ul class="cap-item-bullets">
+            <li>Application vulnerability analysis</li>
+            <li>Code-level security reviews</li>
+            <li>FISMA / NIST compliance readiness</li>
+            <li>Remediation planning</li>
+            <li>PHP &amp; .NET expertise</li>
+          </ul>
+        </div>
+        <div class="cap-item">
+          <div class="cap-item-title">Platform Management &amp; Consulting</div>
+          <div class="cap-item-naics">NAICS 541512 · 541511</div>
+          <ul class="cap-item-bullets">
+            <li>24/7 infrastructure monitoring</li>
+            <li>Patch management</li>
+            <li>Incident response</li>
+            <li>Azure / AWS / GCP cloud operations</li>
+            <li>SaaS &amp; PaaS management</li>
+          </ul>
+        </div>
+        <div class="cap-item">
+          <div class="cap-item-title">Software Architecture &amp; Development</div>
+          <div class="cap-item-naics">NAICS 541511 · 511210</div>
+          <ul class="cap-item-bullets">
+            <li>Greenfield &amp; legacy modernization</li>
+            <li>.NET, PHP, iOS development</li>
+            <li>Architecture reviews</li>
+            <li>API &amp; microservices design</li>
+            <li>UI/UX design systems</li>
+          </ul>
+        </div>
+        <div class="cap-item">
+          <div class="cap-item-title">Systems &amp; Infrastructure Engineering</div>
+          <div class="cap-item-naics">NAICS 541512</div>
+          <ul class="cap-item-bullets">
+            <li>Cloud-native architecture</li>
+            <li>On-premises &amp; hybrid design</li>
+            <li>Network topology design</li>
+            <li>Windows &amp; Linux environments</li>
+            <li>FedRAMP readiness</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- PAST PERFORMANCE -->
+      <div class="section-label">Past Performance</div>
+      <div class="perf-grid">
+        <div class="perf-item">
+          <div class="perf-sector">Federal - Defense</div>
+          <div class="perf-name">U.S. Air Force / AFRL</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Federal - Defense</div>
+          <div class="perf-name">AFOTEC - Kirtland AFB</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Technology</div>
+          <div class="perf-name">Microsoft</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Financial Services</div>
+          <div class="perf-name">MassMutual</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Healthcare</div>
+          <div class="perf-name">Delta Dental</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Healthcare</div>
+          <div class="perf-name">Hawaii Dental Services</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Nonprofit</div>
+          <div class="perf-name">Teach For America</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Higher Education</div>
+          <div class="perf-name">CNM / TechHire NM</div>
+        </div>
+        <div class="perf-item">
+          <div class="perf-sector">Nonprofit</div>
+          <div class="perf-name">Nusenda Foundation</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <div class="badge-8a">SBA 8(a) Certified</div>
+
+      <!-- DIFFERENTIATOR -->
+      <div class="differentiator">
+        <div class="diff-name">Why Cultivating Coders</div>
+        <p>"We cultivate the conditions for technology to serve people - from training first-generation coders to securing a federal agency's most critical systems."</p>
+      </div>
+
+      <!-- CONTRACT INFO -->
+      <div class="info-block">
+        <div class="info-block-title">Contract Information</div>
+        <div class="info-row">
+          <span class="info-key">Certification</span>
+          <span class="info-val green">SBA 8(a) - Active</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Registration</span>
+          <span class="info-val">SAM.gov - Active</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Business Type</span>
+          <span class="info-val">Small Business / LLC</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Location</span>
+          <span class="info-val">Albuquerque, New Mexico</span>
+        </div>
+      </div>
+
+      <!-- NAICS -->
+      <div class="info-block">
+        <div class="info-block-title">NAICS Codes</div>
+        <div class="naics-row">
+          <span class="naics-code">541511</span>
+          <span class="naics-desc">Custom Computer Programming Services</span>
+        </div>
+        <div class="naics-row">
+          <span class="naics-code">541512</span>
+          <span class="naics-desc">Computer Systems Design Services</span>
+        </div>
+        <div class="naics-row">
+          <span class="naics-code">511210</span>
+          <span class="naics-desc">Software Publishers</span>
+        </div>
+      </div>
+
+      <!-- TEAMING -->
+      <div class="info-block">
+        <div class="info-block-title">Teaming Partner</div>
+        <div class="info-row">
+          <span class="info-key">Prime Contractor</span>
+          <span class="info-val">Pixegon</span>
+        </div>
+        <div style="font-size:8px;color:#7a99b8;line-height:1.5;margin-top:4px;">
+          Cultivating Coders works in partnership with Pixegon, an established technology consultancy, providing expanded bench strength for larger engagements.
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="info-block">
+        <div class="info-block-title">Contact</div>
+        <div class="info-row">
+          <span class="info-key">Email</span>
+          <span class="info-val" style="font-size:8.5px;">info@cultivatecoders.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Web</span>
+          <span class="info-val" style="font-size:8.5px;">cultivatecoders.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-key">Location</span>
+          <span class="info-val" style="font-size:8.5px;">Albuquerque, New Mexico</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-left">
+      &copy; 2025 Cultivating Coders LLC &nbsp;·&nbsp; All rights reserved &nbsp;·&nbsp; SBA 8(a) Certified Small Business
+    </div>
+    <div class="footer-right">
+      cultivatecoders.com &nbsp;·&nbsp; info@cultivatecoders.com
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
